@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Destinations | Flight Experts</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <div id="preloader">
+    <div class="loader-container">
+            <div class="pulse-ring"></div>
+            <div class="airplane-icon">&#9992;</div>
+            <div class="loading-text">Preparing Your Journey</div>
+        </div>
+   </div>
+
+    <nav class="mynav navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-airplane-fill" viewBox="0 0 16 16">
+      <path d="M6.428 1.151C6.708.591 7.213 0 8 0s1.292.592 1.572 1.151C9.861 1.73 10 2.431 10 3v3.691l5.17 2.585a1.5 1.5 0 0 1 .83 1.342V12a.5.5 0 0 1-.582.493l-5.507-.918-.375 2.253 1.318 1.318A.5.5 0 0 1 10.5 16h-5a.5.5 0 0 1-.354-.854l1.319-1.318-.376-2.253-5.507.918A.5.5 0 0 1 0 12v-1.382a1.5 1.5 0 0 1 .83-1.342L6 6.691V3c0-.568.14-1.271.428-1.849"/>
+    </svg> Flight Experts</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="destinations.html">All Destinations</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#booking-section">Flights</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#contact">Contact</a>
+            </li>
+            <li class="nav-item mode">
+             <button id="themeToggle" class="theme-toggle-btn">
+      <span id="themeIcon">&#9789;</span> </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+<section id="flights" class="flights-section">
+  <div class="container py-5">
+
+    <div class="section-header text-center mb-5">
+      <h5 class="flights-subtitle">EXPLORE THE WORLD</h5>
+      <h2 class="flights-title">All Destinations</h2>
+      <p class="booking-lead">Browse every destination we offer and click a card to see the full details</p>
+      <div class="luxury-divider"></div>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+
+      <div class="col-lg-4 col-md-6 col-12">
+        <div class="destination-card">
+          <div class="card-img-wrapper">
+            <img class="destination-img" src="https://tse3.mm.bing.net/th/id/OIP.luKkDxt8BN_8yi6w5wk9PgHaDQ?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Egypt">
+            <div class="destination-overlay"></div>
+            <span class="destination-tag">Trending</span>
+          </div>
+          <div class="destination-body">
+            <div class="destination-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="rating-text">(4.9)</span>
+            </div>
+            <div class="destination-header-meta">
+              <h3 class="destination-title">Egypt</h3>
+            </div>
+            <p class="destination-text">Discover ancient wonders and timeless history. From pyramids to Nile, experiencing a journey like no other.</p>
+            <div class="destination-price-wrapper">
+              <span class="price-label">From</span>
+              <span class="price-amount">$1,250</span>
+              <span class="price-meta">/ person</span>
+            </div>
+            <button type="button" class="btn-destination-action">Book Journey</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 col-12">
+        <div class="destination-card">
+          <div class="card-img-wrapper">
+            <img class="destination-img" src="https://tse4.mm.bing.net/th/id/OIP.zL7KoD-PNkLegbq4WKGhjAHaEC?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Canada">
+            <div class="destination-overlay"></div>
+            <span class="destination-tag">Popular</span>
+          </div>
+          <div class="destination-body">
+            <div class="destination-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="rating-text">(4.3)</span>
+            </div>
+            <div class="destination-header-meta">
+              <h3 class="destination-title">Canada</h3>
+            </div>
+            <p class="destination-text">Explore breathtaking landscapes and vibrant cities. Perfect for nature lovers and urban explorers.</p>
+            <div class="destination-price-wrapper">
+              <span class="price-label">From</span>
+              <span class="price-amount">$1,520</span>
+              <span class="price-meta">/ person</span>
+            </div>
+            <button type="button" class="btn-destination-action">Book Journey</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 col-12">
+        <div class="destination-card">
+          <div class="card-img-wrapper">
+            <img class="destination-img" src="https://tse3.mm.bing.net/th/id/OIP.1BSoaPwcPAfcpGuCenkGrwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Poland">
+            <div class="destination-overlay"></div>
+            <span class="destination-tag">Explore</span>
+          </div>
+          <div class="destination-body">
+            <div class="destination-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="rating-text">(5)</span>
+            </div>
+            <div class="destination-header-meta">
+              <h3 class="destination-title">Poland</h3>
+            </div>
+            <p class="destination-text">A blend of rich history and modern charm. Walk through historic towns, castles, and cultural landmarks.</p>
+            <div class="destination-price-wrapper">
+              <span class="price-label">From</span>
+              <span class="price-amount">$1,200</span>
+              <span class="price-meta">/ person</span>
+            </div>
+            <button type="button" class="btn-destination-action">Book Journey</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 col-12">
+        <div class="destination-card">
+          <div class="card-img-wrapper">
+            <img class="destination-img" src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=600&auto=format&fit=crop" alt="Maldives">
+            <div class="destination-overlay"></div>
+            <span class="destination-tag">Luxury</span>
+          </div>
+          <div class="destination-body">
+            <div class="destination-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="rating-text">(4.9)</span>
+            </div>
+            <div class="destination-header-meta">
+              <h3 class="destination-title">Maldives</h3>
+            </div>
+            <p class="destination-text">Wake up over crystal clear turquoise lagoons in a private overwater villa with your own ocean deck.</p>
+            <div class="destination-price-wrapper">
+              <span class="price-label">From</span>
+              <span class="price-amount">$2,210</span>
+              <span class="price-meta">/ person</span>
+            </div>
+            <button type="button" class="btn-destination-action">Book Journey</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 col-12">
+        <div class="destination-card">
+          <div class="card-img-wrapper">
+            <img class="destination-img" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=600&auto=format&fit=crop" alt="Paris">
+            <div class="destination-overlay"></div>
+            <span class="destination-tag">City Break</span>
+          </div>
+          <div class="destination-body">
+            <div class="destination-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="rating-text">(4.7)</span>
+            </div>
+            <div class="destination-header-meta">
+              <h3 class="destination-title">Paris</h3>
+            </div>
+            <p class="destination-text">Stroll along the Seine, visit world-class museums, and enjoy boutique stays near the Eiffel Tower.</p>
+            <div class="destination-price-wrapper">
+              <span class="price-label">From</span>
+              <span class="price-amount">$890</span>
+              <span class="price-meta">/ person</span>
+            </div>
+            <button type="button" class="btn-destination-action">Book Journey</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 col-12">
+        <div class="destination-card">
+          <div class="card-img-wrapper">
+            <img class="destination-img" src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?q=80&w=600&auto=format&fit=crop" alt="Tokyo">
+            <div class="destination-overlay"></div>
+            <span class="destination-tag">Urban</span>
+          </div>
+          <div class="destination-body">
+            <div class="destination-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="rating-text">(4.8)</span>
+            </div>
+            <div class="destination-header-meta">
+              <h3 class="destination-title">Tokyo</h3>
+            </div>
+            <p class="destination-text">Experience the perfect mix of ultra-modern skyscrapers and ancient historic shrines.</p>
+            <div class="destination-price-wrapper">
+              <span class="price-label">From</span>
+              <span class="price-amount">$1,450</span>
+              <span class="price-meta">/ person</span>
+            </div>
+            <button type="button" class="btn-destination-action">Book Journey</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 col-12">
+        <div class="destination-card">
+          <div class="card-img-wrapper">
+            <img class="destination-img" src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=600&auto=format&fit=crop" alt="Iceland">
+            <div class="destination-overlay"></div>
+            <span class="destination-tag">Adventure</span>
+          </div>
+          <div class="destination-body">
+            <div class="destination-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="rating-text">(5.0)</span>
+            </div>
+            <div class="destination-header-meta">
+              <h3 class="destination-title">Iceland</h3>
+            </div>
+            <p class="destination-text">Chase waterfalls, relax in thermal hot springs, and view magical night skies.</p>
+            <div class="destination-price-wrapper">
+              <span class="price-label">From</span>
+              <span class="price-amount">$1,800</span>
+              <span class="price-meta">/ person</span>
+            </div>
+            <button type="button" class="btn-destination-action">Book Journey</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 col-12">
+        <div class="destination-card">
+          <div class="card-img-wrapper">
+            <img class="destination-img" src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=600&auto=format&fit=crop" alt="Santorini">
+            <div class="destination-overlay"></div>
+            <span class="destination-tag">Honeymoon</span>
+          </div>
+          <div class="destination-body">
+            <div class="destination-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="rating-text">(4.8)</span>
+            </div>
+            <div class="destination-header-meta">
+              <h3 class="destination-title">Santorini</h3>
+            </div>
+            <p class="destination-text">Relax over pristine white-washed cliffs overlooking deep Aegean blue waters and iconic sunsets.</p>
+            <div class="destination-price-wrapper">
+              <span class="price-label">From</span>
+              <span class="price-amount">$2,100</span>
+              <span class="price-meta">/ person</span>
+            </div>
+            <button type="button" class="btn-destination-action">Book Journey</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 col-12">
+        <div class="destination-card">
+          <div class="card-img-wrapper">
+            <img class="destination-img" src="https://images.unsplash.com/photo-1533900298318-6b8da08a523e?q=80&w=600&auto=format&fit=crop" alt="Amalfi Coast">
+            <div class="destination-overlay"></div>
+            <span class="destination-tag">Luxury Coast</span>
+          </div>
+          <div class="destination-body">
+            <div class="destination-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="rating-text">(4.9)</span>
+            </div>
+            <div class="destination-header-meta">
+              <h3 class="destination-title">Amalfi Coast</h3>
+            </div>
+            <p class="destination-text">Stroll private citrus groves, ancient cliffside roads, and sunset yachts along the coast.</p>
+            <div class="destination-price-wrapper">
+              <span class="price-label">From</span>
+              <span class="price-amount">$2,780</span>
+              <span class="price-meta">/ person</span>
+            </div>
+            <button type="button" class="btn-destination-action">Book Journey</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-5">
+      <a href="index.html" class="btn-view-all-destinations">Back to Home</a>
+    </div>
+
+  </div>
+</section>
+
+<hr>
+  <footer class="footer">
+  <div class="container">
+    <div class="footer-bottom-meta d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <p class="copyright-text">&copy; 2026 Fights Experts. All rights reserved.</p>
+      <p class="credit-text">Designed with premium elegance.</p>
+    </div>
+  </div>
+</footer>
+
+    <!-- Same popup box used on the homepage -->
+    <div class="modal fade" id="detailsModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content details-modal-content">
+
+          <button type="button" class="btn-close details-modal-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+          <div class="modal-img-wrapper">
+            <img id="modalImg" src="" alt="" class="modal-img">
+            <div class="modal-img-overlay"></div>
+            <span id="modalBadge" class="modal-badge-tag"></span>
+          </div>
+
+          <div class="details-modal-body">
+            <div class="modal-top-row">
+              <h3 id="modalTitle" class="modal-title-text">Details</h3>
+              <span id="modalStars" class="modal-stars"></span>
+            </div>
+
+            <p id="modalDesc" class="modal-desc"></p>
+
+            <ul class="modal-highlights-list">
+              <li>Round-trip flights included</li>
+              <li>Handpicked accommodation</li>
+              <li>Daily breakfast included</li>
+              <li>24/7 travel support</li>
+            </ul>
+
+            <div class="modal-price-row">
+              <div>
+                <span class="modal-price-label">Starting From</span>
+                <span id="modalPrice" class="modal-price"></span>
+              </div>
+              <button type="button" class="btn-luxury" data-bs-dismiss="modal" id="modalBookBtn">Book This</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
